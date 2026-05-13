@@ -20,6 +20,7 @@ media/
 # Virtual Environments
 .env
 .venv
+myvenv/
 
 # IDEs
 .vscode/
