@@ -1,0 +1,13 @@
+.git
+.venv
+myvenv
+.env
+.env.local
+db.sqlite3
+*.pyc
+__pycache__
+.pytest_cache
+.coverage
+*.log
+node_modules
+*.egg-info
